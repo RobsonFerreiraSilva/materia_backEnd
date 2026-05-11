@@ -1,2 +1,2 @@
 # materia_backEnd
-aula pratica de bCKEND
+aula prática de BACKEND
